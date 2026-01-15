@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS s_sql_dds.t_menu_item (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL UNIQUE
+);
